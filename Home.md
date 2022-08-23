@@ -1,4 +1,4 @@
-## Welcome to the OpenTechPack wiki!
+Welcome to the OpenTechPack wiki!
 
 What would be the common elements of a TechPack in the Apparel industry?
 
