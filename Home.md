@@ -24,3 +24,8 @@ What would be the common elements of a TechPack in the Apparel industry?
 
 * BOL
 * BOM
+
+## Additional tools
+
+* Recognition
+* Extraction
